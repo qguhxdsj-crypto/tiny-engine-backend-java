@@ -42,6 +42,7 @@ public class LoginConfig implements WebMvcConfigurer {
                 "/platform-center/api/user/forgot-password",
                 // AI
                 "/app-center/api/ai/chat",
+                 "/swagger-ui/*",
                 "/app-center/api/chat/completions"
             );
     }
